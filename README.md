@@ -9,7 +9,7 @@ Role-based college communication and management portal for **BMS Institute of Te
 - **Admin** configures departments, clusters, sections, users, period slots, holidays and college-wide notices.
 
 The two flagship modules are **Timetable + Live Availability** and **Complaint Management** (routing, SLA and escalation).
-
+ 
 ## Project documents
 
 | Document | Contents |
