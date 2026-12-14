@@ -1,7 +1,7 @@
 # CampusConnect · BMSIT&M
 
 Role-based college communication and management portal for **BMS Institute of Technology and Management** (final-year SEPM major project).
-
+ 
 - **Students** find teachers and their live availability, see today's classes, raise and track complaints, and read notices.
 - **Teachers** manage their timetable (manual grid or OCR scan), mark unavailability, toggle meeting availability and answer complaint response requests.
 - **Cluster Heads** (one per cluster) monitor their cluster and handle routed complaints.
